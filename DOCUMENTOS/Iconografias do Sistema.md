@@ -428,6 +428,90 @@ textAlign=center
 ````col-md
 textAlign=center
 ===
+**Lista Formularios**
+![[Pasted image 20261128170447.png]]
+```html
+<icone-lista-formulario></icone-lista-formulario>
+```
+````
+````col-md
+textAlign=center
+===
+**Criar Relatorio**
+![[Pasted image 20261128170508.png]]
+```html
+<icone-criar-relatorio></icone-criar-relatorio>
+```
+````
+````col-md
+textAlign=center
+===
+**Formulário Cliente Sem Contato**
+![[Pasted image 20261128170523.png]]
+```html
+<componente></componente>
+```
+````
+````col-md
+textAlign=center
+===
+**Formulário Atraso inicio de Rota**
+![[Pasted image 20261128170540.png]]
+```html
+<componente></componente>
+```
+````
+`````
+
+`````col
+````col-md
+textAlign=center
+===
+**Formulário Hora Extra**
+![[Pasted image 20261128170601.png]]
+```html
+<componente></componente>
+```
+````
+````col-md
+textAlign=center
+===
+**Formulário Imprevisto na Rota**
+![[Pasted image 20261128170611.png]]
+```html
+<componente></componente>
+```
+````
+````col-md
+textAlign=center
+===
+**Formulário Desvio de Rota**
+![[Pasted image 20261128170625.png]]
+```html
+<componente></componente>
+```
+````
+````col-md
+textAlign=center
+===
+**Formulário Ajuste de Ponto**
+![[Pasted image 20261128170634.png]]
+```html
+<componente></componente>
+```
+````
+````col-md
+textAlign=center
+===
+**Formulário de Chuva**
+![[Pasted image 20261128170647.png]]
+```html
+<componente></componente>
+```
+````
+````col-md
+textAlign=center
+===
 **Nome_Icone**
 img
 ```html
@@ -444,8 +528,6 @@ img
 ```
 ````
 `````
-
-
 
 ---
 
@@ -497,7 +579,23 @@ img
 > <componente></componente>
 > ```
 > ````
+> ````col-md
+> textAlign=center
+> ===
+> **Nome_Icone**
+> img
+> ```html
+> <componente></componente>
+> ```
+> ````
+> ````col-md
+> textAlign=center
+> ===
+> **Nome_Icone**
+> img
+> ```html
+> <componente></componente>
+> ```
+> ````
 > `````
 > ``````
-
-

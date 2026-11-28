@@ -44,6 +44,10 @@ https://script.google.com/macros/s/AKfycbyTYLgDCUUZjnHWEP2IWKTlsJvH-bfSdJ4l4WTNg
 ```
 AKfycbyTYLgDCUUZjnHWEP2IWKTlsJvH-bfSdJ4l4WTNg_hJy-i7RTtpNz5jDjnQHfLyledxnw
 ```
+
+```
+AKfycbyTYLgDCUUZjnHWEP2IWKTlsJvH-bfSdJ4l4WTNg_hJy-i7RTtpNz5jDjnQHfLyledxnw
+```
 ## ChangeLog
 
 ### Legendas
@@ -52,6 +56,8 @@ AKfycbyTYLgDCUUZjnHWEP2IWKTlsJvH-bfSdJ4l4WTNg_hJy-i7RTtpNz5jDjnQHfLyledxnw
 - 🟡 **Melhorias:** Otimizações de desempenho ou na interface (UI/UX).
 - 🔴 **Correções (Bug Fixes):** Problemas resolvidos.
 ### Histórico
+- **v0.2.0 - 28 Novembro, 2026**
+	- 🟢 Novo sistema de formulários de justificativa/relato adicionado ao sistema, junto com sistema de lista e exportação.  
 - **v0.1.2 - 19 Novembro, 2026**
 	- 🟢 Nova função de import e export para as fichas de treino, para que técnicos treinadores possam revisar o treino de novos colaboradores.
 	- 🟡 Corrigido o problema do fundo extremamente transparente na Ficha de treinamento dos técnicos.
