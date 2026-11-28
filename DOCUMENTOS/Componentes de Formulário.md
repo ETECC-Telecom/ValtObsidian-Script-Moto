@@ -602,6 +602,79 @@ CSS
 }
 ```
 
+### CheckBox
+
+Código
+```html
+ <div class="form-group-row">
+	<input
+		?checked=""
+	    @change=""
+	    type="checkbox" id="info" name="info" value="descricao" class="form-checkbox">
+	<label for="info" class="form-label-inline">Valor</label>
+</div>
+```
+
+CSS
+```css
+.form-group-row {
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+/*CheackBox*/
+/* Inputs de Seleção (Radio e Checkbox) */
+.form-checkbox {
+    -webkit-appearance: none;
+    appearance: none;
+    background-color: #f8fafc;
+    margin: 0;
+    font: inherit;
+    color: var(--destaque-color);
+    width: 18px;
+    height: 18px;
+    border: 2px solid #cbd5e1;
+    display: grid;
+    place-content: center;
+    cursor: pointer;
+    transition: border-color 0.2s ease;
+}
+
+.form-checkbox {
+    border-radius: 4px;
+    /* Levemente arredondado para checkbox */
+}
+
+/* Indicadores internos para Checkbox e Radio ativos */
+
+.form-checkbox::before {
+    content: "";
+    width: 10px;
+    height: 10px;
+    transform: scale(0);
+    transition: 120ms transform ease-in-out;
+    background-color: currentcolor;
+    clip-path: polygon(14% 44%, 0 65%, 50% 100%, 100% 16%, 80% 0%, 43% 62%);
+    /* Formato de "Check" */
+}
+.form-checkbox:checked::before {
+    transform: scale(1);
+}
+
+.form-checkbox:checked {
+    border-color: var(--destaque-color);
+}
+
+.form-checkbox:focus {
+    outline: 2px solid #ebf8ff;
+}
+.form-group-row label{
+    color: var(--text-color);
+}
+```
+
 ````
 ### nome_formulario
 
