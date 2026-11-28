@@ -94,7 +94,7 @@
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 5
       }
     ],
     "direction": "vertical"
@@ -291,11 +291,11 @@
       "obsidian-importer:Importar notas": false
     }
   },
-  "active": "efdf23f77f4ce503",
+  "active": "8019946dca29f96a",
   "lastOpenFiles": [
+    "DOCUMENTOS/Regras de Negócio - Relatórios Externos.md",
     "ARVORE/Desenvolvimento.md",
     "DOCUMENTOS/Componentes de Formulário.md",
-    "DOCUMENTOS/Regras de Negócio - Relatórios Externos.md",
     "ARVORE/Planejamento.md",
     "DOCUMENTOS/Planejamento Interfaces Relatórios Externos.md",
     "HOME.md",
