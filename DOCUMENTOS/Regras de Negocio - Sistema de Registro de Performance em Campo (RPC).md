@@ -10,6 +10,8 @@ Descrição:
 ```table-of-contents
 ```
 ---
+
+- [[Dump da estrutura de dados da Ficha de progressão]]
 ## Atualização de Status de Elegibilidade
 
 O status de elegibilidade possui ao todo 4 atributos que devem ser monitorados para definir se o técnico está apto a subir de cargo. Até o momento temos apenas uma regra, porém iremos adicionar mais critérios para os demais cargos do setor:
@@ -24,7 +26,10 @@ Auxiliar de Suporte Externo -> Assistente de Suporte Externo
 Esses atributos de progressão são calculados automaticamente quando aberto a ficha. E é responsabilidade da classe pai calcular essas regras de negocio. 
 ## Sincronismo com a Planilha - Desconsiderado por Hora!
 
+> [!danger] O sinc por planilha foi desconsiderado a primeiro momento. A classe pai será criada para exportar o relatório em MD ou estrutura JSON para import
+
 Cada registro de ficha RPC estará gravada em uma planilha de dados simples contendo as colunas: 
+
 - **uuid**: Identificador único e permanente da ficha.
 - **versao**: Versão atual do registro na planilha, incrementada pelo backend após cada gravação confirmada.
 - **modificacao**:	Contador local que aumenta a cada alteração realizada na ficha.

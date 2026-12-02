@@ -64,6 +64,7 @@ Thumb: Pasted image 20260507141628.png
 - [[Variáveis de Lista Exportadas - Lista de Tipos de ativos da Empresa]]
 - [[Variáveis de Lista Exportadas - Lista de Motivos de Troca]]
 - [[Variáveis de Lista Exportadas - Lista de Parentesco]]
+- [[Variáveis de Lista Exportada - Lista de Cargos do Setor Moto]]
 #### [[Data de Informações passadas ao cliente]]
 #### [[Data de Informações passadas ao cliente - Atendimento ao Cliente]]
 ###  Links Externos
