@@ -44,35 +44,98 @@ Descrição:
 
 `indicadores_performance`
 ```json
-[
+quantidade_os = [
 	{
-		data: null,
-		qtd_os: null,
-		media_diaria_os: null,
-		reincidencia: null,
-		ofensores: null,
-		advertencias: null,
-		tmr_pf: null,
-		tmr_pj: null,
-		relatorios:[
-			//String de relatorio.
-		]
+		ano: "AAAA",
+		mes: "MM",
+		qtd: null,
+		relatorio: null,
 	}
 ]
+
+media_diaria_os = [
+	{
+		ano: "AAAA",
+		mes: "MM",
+		media: null,
+		relatorio: null,
+	}
+]
+
+reincidencia = [
+	{
+		ano: "AAAA",
+		mes: "MM",
+		qtd_reincidencia: null,
+		relatorio: null,
+	}
+]
+
+ofensores = [
+	{
+		ano: "AAAA",
+		mes: "MM",
+		qtd_ofensores: null,
+		relatorio: null,
+	}
+]
+
+advertencias = [
+	{
+		ano: "AAAA",
+		mes: "MM",
+		CI: null,
+		relatorio: null,
+	}
+]
+
+tmr = [
+	{
+		ano: "AAAA",
+		mes: "MM",
+		tmr_pj: "HH:MM:SS",
+		tmr_pf: "HH:MM:SS",,
+		relatorio: null,
+	}
+]
+
 ```
 
 `gestao_ativos_seguranca`
 ```json
-[
+multas:[
 	{
-		data:null,
-		multas: null,
-		sinitros: null,
-		ativos: null,
-		ferramental: null, 
-		alertas:[
-			
-		]			
+		ano: "AAAA",
+		mes: "MM",
+		CI: null,
+		relatorio: null,
+	}
+]
+
+sinitros:[
+	{
+		ano: "AAAA",
+		mes: "MM",
+		CI: null,
+		relatorio: null,
+	}
+]
+
+ativos:[
+	{
+		ano: "AAAA",
+		mes: "MM",
+		CI: null,
+		relatorio: null,
+	}
+]
+
+ferramental:[
+	{
+		ano: "AAAA",
+		mes: "MM",
+		CI: null,
+		relatorio: null,
 	}
 ]
 ```
