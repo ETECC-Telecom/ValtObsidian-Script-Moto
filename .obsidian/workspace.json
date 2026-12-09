@@ -136,7 +136,7 @@
             }
           }
         ],
-        "currentTab": 8
+        "currentTab": 7
       }
     ],
     "direction": "vertical"
@@ -333,15 +333,15 @@
       "obsidian-importer:Importar notas": false
     }
   },
-  "active": "6d39af097385d4af",
+  "active": "c58538e080524304",
   "lastOpenFiles": [
-    "HOME.md",
-    "ARVORE/Planejamento.md",
     "DOCUMENTOS/Dump da estrutura de dados da Ficha de progressão.md",
+    "ARVORE/Planejamento.md",
+    "ARVORE/Documentação Final.md",
+    "HOME.md",
     "ARVORE/Anexos.md",
     "DOCUMENTOS/Variáveis de Lista Exportada - Lista de Cargos do Setor Moto.md",
     "DOCUMENTOS/Sem título 10.md",
-    "ARVORE/Documentação Final.md",
     "DOCUMENTOS/Regras de Negocio - Sistema de Registro de Performance em Campo (RPC).md",
     "DOCUMENTOS/Variáveis de Lista Exportadas - Lista de DNS.md",
     "DOCUMENTOS/Data de Informações passadas ao cliente - Atendimento ao Cliente.md",
