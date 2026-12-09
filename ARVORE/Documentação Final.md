@@ -7,7 +7,7 @@ tags:
 Pai: "[[HOME]]"
 Thumb: Pasted image 20260507141621.png
 ---
-
+	
 [↩️ Voltar](HOME)
 ```table-of-contents
 ```
