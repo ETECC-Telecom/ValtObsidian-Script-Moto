@@ -57,8 +57,3 @@ Links, anotações, vídeos, artigos…
 > [!info]- Sobre
 > **Escopo Inicial** é a definição clara e objetiva do que **a primeira versão do seu projeto realmente precisa ter para funcionar**, sem incluir extras ou melhorias futuras. É uma lista do **mínimo necessário** para entregar algo utilizável, testável ou demonstrável — como as funções básicas, telas essenciais, regras principais ou integrações obrigatórias. Tudo que não for indispensável fica para versões futuras. É a forma de evitar que o projeto cresça demais antes de ficar pronto e garantir foco no que importa primeiro.
 
-> [!abstract] 
-
-> [!example] 
-
-

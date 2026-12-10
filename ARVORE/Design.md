@@ -59,6 +59,7 @@ https://uiverse.io/xXJollyHAKERXx/lucky-falcon-75
 ## Wireframes
 
 - [[Design dos componentes]]
+-  [[Wireframe da Página do Registro de Performance em Campo (RPC)]]
 
 **Wireframes da página de Treino**
 - [[Pagina Inicial de Treino.excalidraw]]
