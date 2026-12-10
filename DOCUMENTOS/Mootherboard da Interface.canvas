@@ -27,14 +27,14 @@
 		{"id":"ed8e6953de6eb1ee","type":"file","file":"DOCUMENTOS/Pagina Inicial de Treino.excalidraw.md","x":-940,"y":1100,"width":400,"height":400},
 		{"id":"f9273e3e6236dd4b","type":"file","file":"DOCUMENTOS/Dump da Estrutura de Dados da Ficha de Treino.md","x":-420,"y":1020,"width":400,"height":400},
 		{"id":"74a114e31e7f5930","type":"text","text":"[[Regras de Negocio - Ficha de Treino Técnico]]","x":-440,"y":832,"width":280,"height":78},
-		{"id":"0745758573f1e9dd","x":-1690,"y":1100,"width":400,"height":400,"type":"file","file":"DOCUMENTOS/Planejamento da Gestão de Progressão Técnica (RPC).md"},
+		{"id":"0745758573f1e9dd","type":"file","file":"DOCUMENTOS/Planejamento da Gestão de Progressão Técnica (RPC).md","x":-1690,"y":1100,"width":400,"height":400},
 		{"id":"e08905158475d7ea","type":"text","text":"[[Regras de Negocio - Abertura e Fechamento de Auditoria Externa Acompanhada]]","x":-1919,"y":782,"width":354,"height":50},
 		{"id":"6d832981a56701ff","type":"text","text":"[[Regras de Negocio - Sistema de Registro de Performance em Campo (RPC)]]","x":-1815,"y":560,"width":250,"height":60},
 		{"id":"f8c4a116569eec17","type":"text","text":"- [[Regras de Negocio - Abertura e Fechamento de auditoria externa pós atendimento]]","x":-1865,"y":680,"width":335,"height":50},
-		{"id":"615307003ba85dc7","x":-2090,"y":1860,"width":400,"height":225,"type":"file","file":"ANEXOS/Pasted image 20261210150123.png"},
-		{"id":"d255eb0b97de4335","x":-2090,"y":1600,"width":400,"height":225,"type":"file","file":"ANEXOS/Pasted image 20261210150116.png"},
-		{"id":"bfe6e6f240664e67","x":-1660,"y":1600,"width":400,"height":225,"type":"file","file":"ANEXOS/Pasted image 20261210150127.png"},
-		{"id":"a07e97520a5efaf1","x":-1660,"y":1860,"width":400,"height":225,"type":"file","file":"ANEXOS/Pasted image 20261210150133.png"}
+		{"id":"bfe6e6f240664e67","type":"file","file":"ANEXOS/Pasted image 20261210150127.png","x":-1490,"y":1620,"width":594,"height":334},
+		{"id":"d255eb0b97de4335","type":"file","file":"ANEXOS/Pasted image 20261210150116.png","x":-2128,"y":1620,"width":594,"height":334},
+		{"id":"615307003ba85dc7","type":"file","file":"ANEXOS/Pasted image 20261210150123.png","x":-2128,"y":2006,"width":594,"height":334},
+		{"id":"a07e97520a5efaf1","type":"file","file":"ANEXOS/Pasted image 20261210150133.png","x":-1490,"y":2006,"width":594,"height":334}
 	],
 	"edges":[
 		{"id":"ca35e079e6ead0d3","fromNode":"ef4f7951eac3cff2","fromSide":"right","toNode":"a894f0fb4e4e31b2","toSide":"left"},
