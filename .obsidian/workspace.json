@@ -52,7 +52,7 @@
             }
           },
           {
-            "id": "59435f95ba466b40",
+            "id": "efe9ed215407870d",
             "type": "leaf",
             "state": {
               "type": "excalidraw",
@@ -61,6 +61,18 @@
               },
               "icon": "excalidraw-icon",
               "title": "Wireframe Página Inicial - Ficha Registro de Performance em Campo.excalidraw"
+            }
+          },
+          {
+            "id": "59435f95ba466b40",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw",
+              "state": {
+                "file": "DOCUMENTOS/Wireframe Página de Registro - Ficha Registro de Performance em Campo.excalidraw.md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "Wireframe Página de Registro - Ficha Registro de Performance em Campo.excalidraw"
             }
           },
           {
@@ -78,7 +90,7 @@
             }
           }
         ],
-        "currentTab": 3
+        "currentTab": 4
       }
     ],
     "direction": "vertical"
@@ -277,10 +289,11 @@
   },
   "active": "59435f95ba466b40",
   "lastOpenFiles": [
-    "DOCUMENTOS/Wireframe da Página do Registro de Performance em Campo (RPC).md",
-    "DOCUMENTOS/Wireframe Página Inicial - Ficha RPC..md",
     "DOCUMENTOS/Wireframe Página Inicial - Ficha Registro de Performance em Campo.excalidraw.md",
+    "DOCUMENTOS/Wireframe da Página do Registro de Performance em Campo (RPC).md",
     "DOCUMENTOS/Regras de Negocio - Sistema de Registro de Performance em Campo (RPC).md",
+    "DOCUMENTOS/Wireframe Página de Registro - Ficha Registro de Performance em Campo.excalidraw.md",
+    "DOCUMENTOS/Wireframe Página Inicial - Ficha RPC..md",
     "ARVORE/Design.md",
     "HOME.md",
     "ARVORE/Planejamento.md",
@@ -312,7 +325,6 @@
     "ARVORE/Deploy(Entrega).md",
     "ARVORE/Arquitetura.md",
     "DOCUMENTOS/Classe - Relatório Externo.md",
-    "DOCUMENTOS/Classe - Categoria Cliente_sem_Contato.md",
     "DOCUMENTOS/Mootherboard da Interface.canvas",
     "DOCUMENTOS/Moodboard da Identidade Visual.canvas",
     "BASES/MocsHome.base",
