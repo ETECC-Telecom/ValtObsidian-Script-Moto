@@ -27,14 +27,17 @@
             "id": "2e4e97b01ebee4eb",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "canvas",
               "state": {
-                "file": "ARVORE/Design.md",
-                "mode": "source",
-                "source": false
+                "file": "DOCUMENTOS/Mootherboard da Interface.canvas",
+                "viewState": {
+                  "x": -1396.3863419875513,
+                  "y": 1700.1033073407148,
+                  "zoom": 1
+                }
               },
-              "icon": "lucide-file",
-              "title": "Design"
+              "icon": "lucide-layout-dashboard",
+              "title": "Mootherboard da Interface"
             }
           },
           {
@@ -90,7 +93,7 @@
             }
           }
         ],
-        "currentTab": 4
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -287,14 +290,18 @@
       "obsidian-importer:Importar notas": false
     }
   },
-  "active": "59435f95ba466b40",
+  "active": "2e4e97b01ebee4eb",
   "lastOpenFiles": [
+    "ANEXOS/Pasted image 20261210150133.png",
+    "ANEXOS/Pasted image 20261210150127.png",
+    "ANEXOS/Pasted image 20261210150123.png",
+    "ANEXOS/Pasted image 20261210150116.png",
+    "ARVORE/Design.md",
+    "DOCUMENTOS/Wireframe Página de Registro - Ficha Registro de Performance em Campo.excalidraw.md",
     "DOCUMENTOS/Wireframe Página Inicial - Ficha Registro de Performance em Campo.excalidraw.md",
     "DOCUMENTOS/Wireframe da Página do Registro de Performance em Campo (RPC).md",
     "DOCUMENTOS/Regras de Negocio - Sistema de Registro de Performance em Campo (RPC).md",
-    "DOCUMENTOS/Wireframe Página de Registro - Ficha Registro de Performance em Campo.excalidraw.md",
     "DOCUMENTOS/Wireframe Página Inicial - Ficha RPC..md",
-    "ARVORE/Design.md",
     "HOME.md",
     "ARVORE/Planejamento.md",
     "ARVORE/Documentação Final.md",
@@ -319,12 +326,8 @@
     "ANEXOS/Pasted image 20261128170601.png",
     "ANEXOS/Pasted image 20261128170540.png",
     "ANEXOS/Pasted image 20261128170523.png",
-    "ANEXOS/Pasted image 20261128170508.png",
-    "ANEXOS/Pasted image 20261128170447.png",
-    "ANEXOS/Pasted image 20261128163511.png",
     "ARVORE/Deploy(Entrega).md",
     "ARVORE/Arquitetura.md",
-    "DOCUMENTOS/Classe - Relatório Externo.md",
     "DOCUMENTOS/Mootherboard da Interface.canvas",
     "DOCUMENTOS/Moodboard da Identidade Visual.canvas",
     "BASES/MocsHome.base",
