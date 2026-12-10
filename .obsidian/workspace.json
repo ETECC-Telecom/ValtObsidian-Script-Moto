@@ -31,8 +31,8 @@
               "state": {
                 "file": "DOCUMENTOS/Mootherboard da Interface.canvas",
                 "viewState": {
-                  "x": -1065.8159112716257,
-                  "y": 1850.550732543641,
+                  "x": -1667.1172314419284,
+                  "y": 2158.053229465625,
                   "zoom": 1
                 }
               },
@@ -107,7 +107,7 @@
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 6
       }
     ],
     "direction": "vertical"
@@ -304,14 +304,14 @@
       "obsidian-importer:Importar notas": false
     }
   },
-  "active": "59435f95ba466b40",
+  "active": "4f448f6d823a8cdc",
   "lastOpenFiles": [
-    "DOCUMENTOS/Wireframe Página Inicial - Ficha Registro de Performance em Campo.excalidraw.md",
-    "DOCUMENTOS/Wireframe da Página do Registro de Performance em Campo (RPC).md",
+    "DOCUMENTOS/Mootherboard da Interface.canvas",
     "DOCUMENTOS/Wireframe Página de Registro - Ficha Registro de Performance em Campo.excalidraw.md",
     "DOCUMENTOS/Dump da estrutura de dados da Ficha de progressão.md",
+    "DOCUMENTOS/Wireframe da Página do Registro de Performance em Campo (RPC).md",
     "DOCUMENTOS/Regras de Negocio - Sistema de Registro de Performance em Campo (RPC).md",
-    "DOCUMENTOS/Mootherboard da Interface.canvas",
+    "DOCUMENTOS/Wireframe Página Inicial - Ficha Registro de Performance em Campo.excalidraw.md",
     "ARVORE/Design.md",
     "HOME.md",
     "ANEXOS/Pasted image 20261210150133.png",

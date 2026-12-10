@@ -94,7 +94,7 @@ tmr = [
 		ano: "AAAA",
 		mes: "MM",
 		tmr_pj: "HH:MM:SS",
-		tmr_pf: "HH:MM:SS",,
+		tmr_pf: "HH:MM:SS",
 		relatorio: null,
 	}
 ]
@@ -109,6 +109,9 @@ multas:[
 		mes: "MM",
 		CI: null,
 		relatorio: null,
+		data_criacao: "dd-mm-aaaa",
+		data_alteracao: "dd-mm-aaaa",
+		operador: "dd-mm-aaaa",
 	}
 ]
 
@@ -118,6 +121,9 @@ sinitros:[
 		mes: "MM",
 		CI: null,
 		relatorio: null,
+		data_criacao: "dd-mm-aaaa",
+		data_alteracao: "dd-mm-aaaa",
+		operador: "dd-mm-aaaa",
 	}
 ]
 
@@ -127,6 +133,9 @@ ativos:[
 		mes: "MM",
 		CI: null,
 		relatorio: null,
+		data_criacao: "dd-mm-aaaa",
+		data_alteracao: "dd-mm-aaaa",
+		operador: "dd-mm-aaaa",
 	}
 ]
 
@@ -136,6 +145,9 @@ ferramental:[
 		mes: "MM",
 		CI: null,
 		relatorio: null,
+		data_criacao: "dd-mm-aaaa",
+		data_alteracao: "dd-mm-aaaa",
+		operador: "dd-mm-aaaa",
 	}
 ]
 ```
