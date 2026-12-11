@@ -86,6 +86,9 @@ advertencias = [
 		mes: "MM",
 		CI: null,
 		relatorio: null,
+		data_criacao: "dd-mm-aaaa",
+		data_alteracao: "dd-mm-aaaa",
+		operador: "dd-mm-aaaa",
 	}
 ]
 
