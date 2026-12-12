@@ -13,6 +13,6 @@ Descrição:
 ## Página Inicial
 
 ![[Wireframe Página Inicial - Ficha Registro de Performance em Campo.excalidraw]]
-
 ## Página de Reg
+
 ![[Wireframe Página de Registro - Ficha Registro de Performance em Campo.excalidraw]]
