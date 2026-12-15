@@ -41,18 +41,6 @@
             }
           },
           {
-            "id": "59435f95ba466b40",
-            "type": "leaf",
-            "state": {
-              "type": "excalidraw",
-              "state": {
-                "file": "DOCUMENTOS/Wireframe Página de Registro - Ficha Registro de Performance em Campo.excalidraw.md"
-              },
-              "icon": "excalidraw-icon",
-              "title": "Wireframe Página de Registro - Ficha Registro de Performance em Campo.excalidraw"
-            }
-          },
-          {
             "id": "1e8e17cd2fd2bd4d",
             "type": "leaf",
             "state": {
@@ -64,6 +52,18 @@
               },
               "icon": "lucide-file",
               "title": "Wireframe da Página do Registro de Performance em Campo (RPC)"
+            }
+          },
+          {
+            "id": "59435f95ba466b40",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw",
+              "state": {
+                "file": "DOCUMENTOS/Wireframe Página de Registro - Ficha Registro de Performance em Campo.excalidraw.md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "Wireframe Página de Registro - Ficha Registro de Performance em Campo.excalidraw"
             }
           },
           {
@@ -177,7 +177,7 @@
             }
           }
         ],
-        "currentTab": 4
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -374,10 +374,11 @@
       "obsidian-importer:Importar notas": false
     }
   },
-  "active": "efe9ed215407870d",
+  "active": "59435f95ba466b40",
   "lastOpenFiles": [
-    "DOCUMENTOS/Componentes de Formulário.md",
+    "DOCUMENTOS/Wireframe da Página do Registro de Performance em Campo (RPC).md",
     "DOCUMENTOS/Wireframe Página Inicial - Ficha Registro de Performance em Campo.excalidraw.md",
+    "DOCUMENTOS/Componentes de Formulário.md",
     "DOCUMENTOS/Dump da estrutura de dados da Ficha de progressão.md",
     "ARVORE/Desenvolvimento.md",
     "ARVORE/Design.md",
@@ -388,7 +389,6 @@
     "ANEXOS/Pasted image 20261215104412.png",
     "HOME.md",
     "ARVORE/Documentação Final.md",
-    "DOCUMENTOS/Wireframe da Página do Registro de Performance em Campo (RPC).md",
     "DOCUMENTOS/Wireframe Página de Registro - Ficha Registro de Performance em Campo.excalidraw.md",
     "DOCUMENTOS/Mootherboard da Interface.canvas",
     "ANEXOS/Pasted image 20261210150133.png",
