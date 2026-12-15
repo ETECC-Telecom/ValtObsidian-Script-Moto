@@ -341,6 +341,15 @@ textAlign=center
 ````col-md
 textAlign=center
 ===
+**Seta Avançar**
+![[Pasted image 20261215112256.png]]
+```html
+<icone-avancar></icone-avancar>
+```
+````
+````col-md
+textAlign=center
+===
 **Plus**
 ![[Pasted image 20261021120320.png]]
 ```html
