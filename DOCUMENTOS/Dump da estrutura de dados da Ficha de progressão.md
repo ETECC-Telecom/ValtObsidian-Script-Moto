@@ -221,7 +221,9 @@ ferramental:[
 		tipo: null, //feedback ou proatividade
 		data: null,
 		categoria:null, //Positivo/Negativo/Neutro para categoria de feedback
-		relatorio: null
+		relatorio: null,
+		operador: "",
+        data_alteracao: "",
 	}
 ]
 ```
