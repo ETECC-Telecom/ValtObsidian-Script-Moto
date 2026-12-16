@@ -530,6 +530,73 @@ textAlign=center
 ````col-md
 textAlign=center
 ===
+**Icone Performance**
+![[Pasted image 20261216100721.png]]
+```html
+<icone-performance></icone-performance>
+```
+````
+`````
+
+
+`````col
+````col-md
+textAlign=center
+===
+**Ativos e Segurança**
+![[Pasted image 20261216100740.png]]
+```html
+<icone-ativos-seguranca></icone-ativos-seguranca>
+```
+````
+````col-md
+textAlign=center
+===
+**Histórico Geral**
+![[Pasted image 20261216100808.png]]
+```html
+<icone-historico-geral></icone-historico-geral>
+```
+````
+````col-md
+textAlign=center
+===
+**Nome_Icone**
+img
+```html
+<componente></componente>
+```
+````
+````col-md
+textAlign=center
+===
+**Nome_Icone**
+img
+```html
+<componente></componente>
+```
+````
+````col-md
+textAlign=center
+===
+**Nome_Icone**
+img
+```html
+<componente></componente>
+```
+````
+````col-md
+textAlign=center
+===
+**Nome_Icone**
+img
+```html
+<componente></componente>
+```
+````
+````col-md
+textAlign=center
+===
 **Nome_Icone**
 img
 ```html
@@ -537,7 +604,6 @@ img
 ```
 ````
 `````
-
 ---
 
 > [!note]- Estrutura para Catalogo

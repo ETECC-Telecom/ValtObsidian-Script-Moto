@@ -55,7 +55,7 @@
             }
           },
           {
-            "id": "59435f95ba466b40",
+            "id": "9c9d17e15862d77b",
             "type": "leaf",
             "state": {
               "type": "excalidraw",
@@ -191,7 +191,7 @@
             }
           }
         ],
-        "currentTab": 3
+        "currentTab": 9
       }
     ],
     "direction": "vertical"
@@ -388,16 +388,19 @@
       "obsidian-importer:Importar notas": false
     }
   },
-  "active": "59435f95ba466b40",
+  "active": "c61cd55e5f51945e",
   "lastOpenFiles": [
     "DOCUMENTOS/Iconografias do Sistema.md",
     "DOCUMENTOS/Wireframe Página de Registro - Ficha Registro de Performance em Campo.excalidraw.md",
-    "DOCUMENTOS/Componentes de Formulário.md",
-    "ARVORE/Design.md",
-    "DOCUMENTOS/Wireframe Página Inicial - Ficha Registro de Performance em Campo.excalidraw.md",
-    "DOCUMENTOS/Regras de Negocio - Sistema de Registro de Performance em Campo (RPC).md",
-    "DOCUMENTOS/Componente Padrão LIT.md",
     "DOCUMENTOS/Wireframe da Página do Registro de Performance em Campo (RPC).md",
+    "DOCUMENTOS/Wireframe Página Inicial - Ficha Registro de Performance em Campo.excalidraw.md",
+    "DOCUMENTOS/Componente Padrão LIT.md",
+    "DOCUMENTOS/Componentes de Formulário.md",
+    "ANEXOS/Pasted image 20261216100808.png",
+    "ANEXOS/Pasted image 20261216100740.png",
+    "ANEXOS/Pasted image 20261216100721.png",
+    "ARVORE/Design.md",
+    "DOCUMENTOS/Regras de Negocio - Sistema de Registro de Performance em Campo (RPC).md",
     "DOCUMENTOS/Dump da estrutura de dados da Ficha de progressão.md",
     "ARVORE/Desenvolvimento.md",
     "ANEXOS/Pasted image 20261215112256.png",
@@ -421,9 +424,6 @@
     "DOCUMENTOS/Regras de Negócio - Relatórios Externos.md",
     "DOCUMENTOS/Modelo de Modal.md",
     "ANEXOS/Pasted image 20261128170647.png",
-    "ANEXOS/Pasted image 20261128170634.png",
-    "ANEXOS/Pasted image 20261128170625.png",
-    "ANEXOS/Pasted image 20261128170611.png",
     "ARVORE/Deploy(Entrega).md",
     "ARVORE/Arquitetura.md",
     "DOCUMENTOS/Moodboard da Identidade Visual.canvas",
