@@ -31,8 +31,8 @@
               "state": {
                 "file": "DOCUMENTOS/Mootherboard da Interface.canvas",
                 "viewState": {
-                  "x": -1595.2018525942206,
-                  "y": 1833.256731933271,
+                  "x": -1100.0018861635565,
+                  "y": 2166.456698363935,
                   "zoom": 1
                 }
               },
@@ -191,7 +191,7 @@
             }
           }
         ],
-        "currentTab": 9
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -388,14 +388,15 @@
       "obsidian-importer:Importar notas": false
     }
   },
-  "active": "c61cd55e5f51945e",
+  "active": "9c9d17e15862d77b",
   "lastOpenFiles": [
-    "DOCUMENTOS/Iconografias do Sistema.md",
-    "DOCUMENTOS/Wireframe Página de Registro - Ficha Registro de Performance em Campo.excalidraw.md",
+    "DOCUMENTOS/Mootherboard da Interface.canvas",
     "DOCUMENTOS/Wireframe da Página do Registro de Performance em Campo (RPC).md",
+    "DOCUMENTOS/Wireframe Página de Registro - Ficha Registro de Performance em Campo.excalidraw.md",
     "DOCUMENTOS/Wireframe Página Inicial - Ficha Registro de Performance em Campo.excalidraw.md",
-    "DOCUMENTOS/Componente Padrão LIT.md",
     "DOCUMENTOS/Componentes de Formulário.md",
+    "DOCUMENTOS/Componente Padrão LIT.md",
+    "DOCUMENTOS/Iconografias do Sistema.md",
     "ANEXOS/Pasted image 20261216100808.png",
     "ANEXOS/Pasted image 20261216100740.png",
     "ANEXOS/Pasted image 20261216100721.png",
@@ -407,7 +408,6 @@
     "ANEXOS/Pasted image 20261215104412.png",
     "HOME.md",
     "ARVORE/Documentação Final.md",
-    "DOCUMENTOS/Mootherboard da Interface.canvas",
     "ANEXOS/Pasted image 20261210150133.png",
     "ANEXOS/Pasted image 20261210150127.png",
     "ANEXOS/Pasted image 20261210150123.png",
