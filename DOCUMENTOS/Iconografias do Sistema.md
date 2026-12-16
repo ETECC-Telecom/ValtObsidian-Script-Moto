@@ -555,7 +555,7 @@ textAlign=center
 **Histórico Geral**
 ![[Pasted image 20261216100808.png]]
 ```html
-<icone-historico-geral></icone-historico-geral>
+<componente></componente>
 ```
 ````
 ````col-md
