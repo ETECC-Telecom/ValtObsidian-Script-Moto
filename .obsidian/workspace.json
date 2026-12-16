@@ -191,7 +191,7 @@
             }
           }
         ],
-        "currentTab": 3
+        "currentTab": 10
       }
     ],
     "direction": "vertical"
@@ -388,13 +388,13 @@
       "obsidian-importer:Importar notas": false
     }
   },
-  "active": "9c9d17e15862d77b",
+  "active": "725eb5ca519ee5ef",
   "lastOpenFiles": [
+    "DOCUMENTOS/Componente Padrão LIT.md",
+    "DOCUMENTOS/Wireframe Página de Registro - Ficha Registro de Performance em Campo.excalidraw.md",
     "DOCUMENTOS/Iconografias do Sistema.md",
     "ARVORE/Design.md",
-    "DOCUMENTOS/Wireframe Página de Registro - Ficha Registro de Performance em Campo.excalidraw.md",
     "DOCUMENTOS/Wireframe da Página do Registro de Performance em Campo (RPC).md",
-    "DOCUMENTOS/Componente Padrão LIT.md",
     "DOCUMENTOS/Componentes de Formulário.md",
     "DOCUMENTOS/Mootherboard da Interface.canvas",
     "DOCUMENTOS/Wireframe Página Inicial - Ficha Registro de Performance em Campo.excalidraw.md",
