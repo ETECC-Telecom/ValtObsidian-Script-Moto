@@ -561,10 +561,10 @@ textAlign=center
 ````col-md
 textAlign=center
 ===
-**Nome_Icone**
-img
+**Cargo**
+![[Pasted image 20261216150613.png]]
 ```html
-<componente></componente>
+<icone-cargo></icone-cargo>
 ```
 ````
 ````col-md
